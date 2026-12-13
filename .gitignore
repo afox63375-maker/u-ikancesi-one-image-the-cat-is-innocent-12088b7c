@@ -1,0 +1,8 @@
+kit.tar.gz
+kit/
+work/
+progress.md
+download-kit.py
+transcripts.tar.gz
+__pycache__/
+*.pyc
